@@ -1,5 +1,5 @@
-#  QCMed Quiz App  
-A simple quiz application built with **React Native (Expo)** as part of the QCMed technical test.  
+#  General Knowledge Quiz App  
+A simple quiz application built with **React Native (Expo)** .  
 The project demonstrates clean architecture, state management, navigation, API integration, and UI organization.
 
 ---
